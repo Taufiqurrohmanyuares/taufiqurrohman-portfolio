@@ -20,6 +20,26 @@ export const projects: Project[] = [
     "repo": "https://github.com/Taufiqurrohmanyuares/PanenLog"
   },
   {
+    "title": "E-Posyandu",
+    "category": "Web",
+    "tags": [
+      "WEB APP",
+      "HEALTHCARE",
+      "NEXT.JS",
+      "TYPESCRIPT",
+      "SUPABASE",
+      "TAILWIND CSS"
+    ],
+    "desc": "Sistem informasi manajemen Posyandu berbasis web untuk pencatatan tumbuh kembang anak, riwayat imunisasi, dan pemantauan status gizi secara digital.",
+    "overview": "Pengembangan aplikasi web Posyanduku (E-Posyandu) dengan arsitektur Full-Stack Next.js, TypeScript, Tailwind CSS, dan Supabase (PostgreSQL). Sistem ini memfasilitasi pengelolaan data kader, wali, anak, master imunisasi, pencatatan pemeriksaan antropometri berkala, ekspor laporan ke Excel, serta portal publik bagi orang tua untuk memantau grafik pertumbuhan anak tanpa perlu login.",
+    "problem": "Pencatatan administrasi Posyandu yang masih dilakukan secara manual pada buku register menyulitkan kader dalam melacak riwayat imunisasi, merekap laporan berkala, serta membatasi akses orang tua untuk memantau grafik perkembangan balita secara mandiri.",
+    "impact": "Mendigitalisasi alur pencatatan kesehatan ibu dan anak secara terpusat, mempercepat penyusunan serta ekspor laporan kader ke format Excel, dan memudahkan orang tua memantau riwayat vaksinasi serta grafik pertumbuhan anak melalui fitur pencarian publik.",
+    "image": "/images/projects/posyanduku.webp",
+    "fit": "contain",
+    "demo": "https://posyanduku-alpha.vercel.app/",
+    "repo": "https://github.com/Taufiqurrohmanyuares/posyanduku.git"
+  },
+  {
     "title": "Warung Keuangan",
     "category": "Web",
     "tags": [
