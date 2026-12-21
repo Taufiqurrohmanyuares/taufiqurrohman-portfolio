@@ -60,19 +60,21 @@ export const projects: Project[] = [
     "repo": "https://github.com/Taufiqurrohmanyuares/posyanduku.git"
   },
   {
-    "title": "Warung Keuangan",
+    "title": "WarungPOS",
     "category": "Web",
     "tags": [
       "NEXT.JS",
+      "TYPESCRIPT",
+      "SUPABASE",
       "TAILWIND CSS",
-      "WEB APP",
-      "AI"
+      "GEMINI AI",
+      "WEB APP"
     ],
-    "desc": "Aplikasi pencatatan dan manajemen keuangan interaktif untuk mempermudah pemantauan arus kas.",
-    "overview": "Platform web yang dirancang untuk membantu pengguna atau pemilik usaha kecil (warung) dalam mencatat pemasukan dan pengeluaran secara digital, praktis, dan real-time.",
-    "problem": "Pencatatan keuangan secara manual seringkali rentan terhadap kesalahan perhitungan dan risiko hilangnya data, sehingga menyulitkan evaluasi arus kas.",
-    "impact": "Memberikan kemudahan pelacakan finansial yang lebih tertata, meminimalisir kesalahan perhitungan, dan membantu pengguna mengambil keputusan finansial yang lebih baik.",
-    "image": "/images/projects/warung.jpg",
+    "desc": "Aplikasi kasir POS, manajemen stok, dan pembukuan harian untuk warung dan UMKM yang dilengkapi insight keuangan bertenaga Gemini AI.",
+    "overview": "Pengembangan aplikasi web full-stack WarungPOS (sebelumnya Warung Keuangan) menggunakan Next.js, TypeScript, Tailwind CSS, dan Supabase (PostgreSQL + RLS & MFA). Dilengkapi fitur kasir POS dengan pemindai barcode, metode pembayaran Tunai & QRIS, struk digital, manajemen produk & stok dengan kompresi foto otomatis, pencatatan kasbon/utang pelanggan, rekap tutup kasir harian, ekspor laporan ke Excel/CSV, grafik arus kas, kustomisasi tema warna, serta ringkasan analisis keuangan bulanan berbasis Gemini AI.",
+    "problem": "Pemilik warung dan UMKM yang masih mencatat penjualan, stok barang, serta kasbon secara manual rentan mengalami selisih kas, kesulitan memantau produk terlaris maupun sisa stok, dan membutuhkan waktu lama saat merekap laporan keuangan harian maupun bulanan.",
+    "impact": "Mempercepat proses transaksi kasir lewat scan barcode dan pemotongan stok otomatis, menjaga keamanan data antar toko dengan Supabase RLS dan MFA, serta membantu pemilik usaha mengambil keputusan bisnis lebih cepat berkat rekap tutup kasir, ekspor Excel, dan ringkasan tren keuangan dari Gemini AI.",
+    "image": "/images/projects/warungpos.png",
     "fit": "cover",
     "demo": "https://warung-keuangan.vercel.app/",
     "repo": "https://github.com/Taufiqurrohmanyuares/warung-keuangan.git"
