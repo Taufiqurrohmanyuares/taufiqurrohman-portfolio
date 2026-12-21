@@ -2,6 +2,26 @@ export type Project = { title: string; category: string; tags: string[]; desc: s
 
 export const projects: Project[] = [
   {
+    "title": "CuciGo",
+    "category": "Web",
+    "tags": [
+      "NEXT.JS",
+      "TYPESCRIPT",
+      "TAILWIND CSS",
+      "LARAVEL",
+      "MYSQL",
+      "WEBSOCKET"
+    ],
+    "desc": "Platform manajemen operasional dan pelacakan laundry modern dengan kasir POS, struk QR termal, mode kurir, dan portal pelanggan real-time.",
+    "overview": "Pengembangan aplikasi web full-stack CuciGo menggunakan Next.js (App Router, TypeScript, Tailwind CSS) dan Laravel 12 REST API dengan MySQL serta pembaruan real-time melalui Laravel Reverb & Laravel Echo. Sistem ini mencakup landing page publik dengan kalkulator tarif dan pelacakan nota/QR tanpa login, dashboard operasional 5 tahap, kasir POS dengan pembayaran Tunai/QRIS/Saldo Deposit, cetak struk termal 80mm + kirim WhatsApp, mode kurir mobile-first, hingga portal pelanggan.",
+    "problem": "Pengelolaan outlet laundry yang masih manual menyulitkan pemantauan progres cucian antar-jemput, rawan salah hitung tagihan maupun keterlambatan pesanan, serta membuat pelanggan harus terus menanyakan status cucian secara manual.",
+    "impact": "Mendigitalisasi seluruh alur operasional laundry dari penjemputan hingga pengantaran secara terintegrasi dan real-time, mempercepat transaksi kasir dengan struk QR dan notifikasi WhatsApp, serta memberi transparansi penuh bagi pelanggan untuk melacak status cucian kapan saja tanpa perlu login.",
+    "image": "/images/projects/cucigo.jpg",
+    "fit": "cover",
+    "demo": "",
+    "repo": "https://github.com/Taufiqurrohmanyuares/CuciGO.git"
+  },
+  {
     "title": "PanenLog",
     "category": "Web",
     "tags": [
