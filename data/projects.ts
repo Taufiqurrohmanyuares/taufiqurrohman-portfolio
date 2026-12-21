@@ -64,6 +64,7 @@ export const projects: Project[] = [
     "category": "Web",
     "tags": [
       "NEXT.JS",
+      "LARAVEL",
       "TYPESCRIPT",
       "SUPABASE",
       "TAILWIND CSS",
@@ -71,7 +72,7 @@ export const projects: Project[] = [
       "WEB APP"
     ],
     "desc": "Aplikasi kasir POS, manajemen stok, dan pembukuan harian untuk warung dan UMKM yang dilengkapi insight keuangan bertenaga Gemini AI.",
-    "overview": "Pengembangan aplikasi web full-stack WarungPOS (sebelumnya Warung Keuangan) menggunakan Next.js, TypeScript, Tailwind CSS, dan Supabase (PostgreSQL + RLS & MFA). Dilengkapi fitur kasir POS dengan pemindai barcode, metode pembayaran Tunai & QRIS, struk digital, manajemen produk & stok dengan kompresi foto otomatis, pencatatan kasbon/utang pelanggan, rekap tutup kasir harian, ekspor laporan ke Excel/CSV, grafik arus kas, kustomisasi tema warna, serta ringkasan analisis keuangan bulanan berbasis Gemini AI.",
+    "overview": "Pengembangan aplikasi web full-stack WarungPOS (sebelumnya Warung Keuangan) menggunakan Next.js, Laravel, TypeScript, Tailwind CSS, dan Supabase (PostgreSQL + RLS & MFA). Dilengkapi fitur kasir POS dengan pemindai barcode, metode pembayaran Tunai & QRIS, struk digital, manajemen produk & stok dengan kompresi foto otomatis, pencatatan kasbon/utang pelanggan, rekap tutup kasir harian, ekspor laporan ke Excel/CSV, grafik arus kas, kustomisasi tema warna, serta ringkasan analisis keuangan bulanan berbasis Gemini AI.",
     "problem": "Pemilik warung dan UMKM yang masih mencatat penjualan, stok barang, serta kasbon secara manual rentan mengalami selisih kas, kesulitan memantau produk terlaris maupun sisa stok, dan membutuhkan waktu lama saat merekap laporan keuangan harian maupun bulanan.",
     "impact": "Mempercepat proses transaksi kasir lewat scan barcode dan pemotongan stok otomatis, menjaga keamanan data antar toko dengan Supabase RLS dan MFA, serta membantu pemilik usaha mengambil keputusan bisnis lebih cepat berkat rekap tutup kasir, ekspor Excel, dan ringkasan tren keuangan dari Gemini AI.",
     "image": "/images/projects/warungpos.png",
